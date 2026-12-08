@@ -31,6 +31,7 @@ export function createSession(userId, res) {
     sameSite: 'lax',
     maxAge: SESSION_MS,
     path: '/',
+    secure: process.env.NODE_ENV === 'production',
   });
 }
 
